@@ -18,7 +18,7 @@ Retrieve hourly grid data by region over a specified interval. Returns a JSON ar
 
 Example query: 
 
-`http://localhost:5000/grid?region=mida&start=2023-04-02T05:00:00&end=2023-04-02T07:00:00`
+`/grid?region=mida&start=2023-04-02T05:00:00&end=2023-04-02T07:00:00`
 
 Sample response:
 
