@@ -12,50 +12,11 @@ Code 200: Response body containing a list of JSON objects.
 Code 400: An error occurred, likely a result of improperly formatted parameters.
 
 Example query: 
+
 `http://localhost:5000/grid?region=mida&start=2023-04-02T05:00:00&end=2023-04-02T07:00:00`
 
 Sample response:
-`[
-    {
-        "region": "mida",
-        "timestamp": "2023-04-02 10:00:00",
-        "megawatts": {
-            "Other": 625,
-            "Hydro": 1838,
-            "Petroleum": 81,
-            "Natural gas": 30947,
-            "Coal": 9821,
-            "Solar": 23,
-            "Wind": 3500,
-            "Nuclear": 28937
-        }
-    },
-    {
-        "region": "mida",
-        "timestamp": "2023-04-02 11:00:00",
-        "megawatts": {
-            "Petroleum": 79,
-            "Natural gas": 32157,
-            "Nuclear": 28920,
-            "Solar": 219,
-            "Coal": 9985,
-            "Hydro": 1970,
-            "Wind": 3734,
-            "Other": 644
-        }
-    },
-    {
-        "region": "mida",
-        "timestamp": "2023-04-02 12:00:00",
-        "megawatts": {
-            "Natural gas": 32615,
-            "Petroleum": 78,
-            "Coal": 10103,
-            "Other": 831,
-            "Nuclear": 28951,
-            "Solar": 1810,
-            "Wind": 4058,
-            "Hydro": 1661
-        }
-    }
-]`
+
+![Screenshot from 2023-04-24 17-05-16](https://user-images.githubusercontent.com/25235320/234116847-b6698e81-edba-4cc6-b9a5-1bd7a0865725.png)
+
+
