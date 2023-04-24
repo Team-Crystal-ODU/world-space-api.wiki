@@ -1,3 +1,5 @@
+**Author:** Jeremiah Shelor
+
 ## **Overview**
 The World Space API Grid endpoint can be called by appending `grid/` to the host name. 
 ## **Supported Functions**
@@ -9,6 +11,7 @@ Retrieve hourly grid data by region over a specified interval. Returns a JSON ar
 ##### end: The end time for the requested interval, as a string in ISO format.
 #### Responses
 Code 200: Response body containing a list of JSON objects.
+
 Code 400: An error occurred, likely a result of improperly formatted parameters.
 
 Example query: 
