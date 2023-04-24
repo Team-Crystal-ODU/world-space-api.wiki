@@ -1,7 +1,7 @@
 **Author:** Jeremiah Shelor
 
 # **Welcome!**
-This is the wiki for the World Space eco-feedback software prototype developed during Spring 2023 at Old Dominion University. Those interested in how the prototype can help end users monitor and visualize the carbon emissions resulting from their computing time should read more about how to use the prototype's [desktop interface](https://github.com/Team-Crystal-ODU/desktop-gui/wiki). 
+This is the wiki for the World Space eco-feedback software prototype developed during the Spring 2023 semester at Old Dominion University. Those interested in how the prototype can help end users monitor and visualize the carbon emissions resulting from their computing time should read more about how to use the prototype's [desktop interface](https://github.com/Team-Crystal-ODU/desktop-gui/wiki). 
 
 The World Space prototype captures real-time CPU and GPU wattage samples using a local daemon built in C#. More information on how to use the [hardware monitor](https://github.com/Team-Crystal-ODU/hardware-monitor/wiki) can be [found here](https://github.com/Team-Crystal-ODU/hardware-monitor/wiki).
 
