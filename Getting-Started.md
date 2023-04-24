@@ -4,11 +4,11 @@
 
 The World Space REST application programming interface (API) provides various data endpoints to support the World Space eco-feedback software prototype developed by Team Crystal in CS411W during the Spring 2023 semester at Old Dominion University.
  
-## **Getting Started**(https://github.com/Team-Crystal-ODU/world-space-api/wiki/Grid)
+## **Getting Started**
 
 The World Space REST API is divided into four resource locations corresponding to key aspects of the prototype functionality:
 
-### */grid*
+### [*/grid*](https://github.com/Team-Crystal-ODU/world-space-api/wiki/Grid)
 The /grid URI path is home to requests for regional electric generation data broken down by fuel type and grouped in hourly increments.
 
 ### */carbon*
