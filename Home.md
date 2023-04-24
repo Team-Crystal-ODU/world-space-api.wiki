@@ -1,2 +1,9 @@
 # **Welcome!**
-This is the wiki for the REST API component of the World Space eco-feedback software prototype developed during Spring 2023 at Old Dominion University. Please [start here](https://github.com/Team-Crystal-ODU/world-space-api/wiki/Getting-Started) to learn more about using the prototype.
+This is the wiki for the World Space eco-feedback software prototype developed during Spring 2023 at Old Dominion University. Those interested in how the prototype can help end users monitor and visualize the carbon emissions resulting from their computing time should read more about how to use the prototype's [desktop interface](https://github.com/Team-Crystal-ODU/desktop-gui/wiki). 
+
+The World Space prototype captures real-time CPU and GPU wattage samples using a local daemon built in C#. More information on how to use the hardware monitor can be [found here](https://github.com/Team-Crystal-ODU/hardware-monitor/wiki).
+
+Believing that gamification can help engage users on important environmental concepts, the prototype also includes an interactive game world component. Gain a better appreciation for the possibilities afforded by a [personalized ecosystem here](https://github.com/Team-Crystal-ODU/world-space-game/wiki)!
+
+Lastly, developers interested in the REST API used to support the prototype should [start here](https://github.com/Team-Crystal-ODU/world-space-api/wiki/Getting-Started) to find documentation on the various URI endpoints developed for the project here.
+
