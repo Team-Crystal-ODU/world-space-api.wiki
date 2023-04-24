@@ -14,7 +14,7 @@ The /grid URI path is home to requests for regional electric generation data bro
 ### [*/carbon*](https://github.com/Team-Crystal-ODU/world-space-api/wiki/Carbon)
 The /carbon URI path provides summary and hourly calculations derived from wattage statistics and regional electricity fuel mix, including estimated carbon dioxide emissions attributable to computing time over the most recent five-day interval.
 
-### */hardware*
+### [*/hardware*](https://github.com/Team-Crystal-ODU/world-space-api/wiki/Hardware)
 The /hardware URI path provides an interface for collecting CPU and GPU wattage samples collected by the World Space prototype's local hardware monitoring daemon. Samples will be stored in a remote database, and hourly statistics will be calculated and updated continuously as new samples are banked.
 
 ### */game*
