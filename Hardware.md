@@ -1,0 +1,2 @@
+## **Overview**
+Local GPU and CPU wattage samples can be sent to the World Space API `/hardware/` endpoint for storage and aggregation. Samples will be used to calculate carbon dioxide emissions estimates based on real-time regional electric grid conditions.
