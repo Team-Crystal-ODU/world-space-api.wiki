@@ -11,7 +11,7 @@ The World Space REST API is divided into four resource locations corresponding t
 ### [*/grid*](https://github.com/Team-Crystal-ODU/world-space-api/wiki/Grid)
 The /grid URI path is home to requests for regional electric generation data broken down by fuel type and grouped in hourly increments.
 
-### */carbon*
+### [*/carbon*](https://github.com/Team-Crystal-ODU/world-space-api/wiki/Carbon)
 The /carbon URI path provides summary and hourly calculations derived from wattage statistics and regional electricity fuel mix, including estimated carbon dioxide emissions attributable to computing time over the most recent five-day interval.
 
 ### */hardware*
