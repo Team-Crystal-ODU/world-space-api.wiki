@@ -7,6 +7,7 @@ Returns a five-day summary of estimated carbon dioxide emissions based on a user
 `user`: Specifies the username of the account for retrieving associated wattage samples.
 #### Responses
 `200`: Response body containing JSON of summary emissions information and source data for a chart visualization of hourly wattage and regional electric energy mix.
+
 `400`: An error occurred, possibly due to missing or malformed parameters.
 #### Example Query String:
 `/carbon?user=ecogamer`
